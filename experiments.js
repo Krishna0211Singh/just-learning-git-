@@ -1,1 +1,1 @@
-console.log("i am just playing with git so if anybody finds this repo on github please do not waste your time.")
+console.log("i am just playing with git so if anybody finds this repo on github please do not waste your time")
